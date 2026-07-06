@@ -71,3 +71,50 @@ Before starting this lab, ensure the following software is installed:
 | Virtualization Provider | Oracle VirtualBox |
 | Tool | Vagrant |
 | Editor | Visual Studio Code 
+---
+
+# Step 1: Install Vagrant
+
+## Purpose
+
+The purpose of this step is to install Vagrant on the local machine. Vagrant is used to create and manage reproducible virtual development environments for DevOps projects.
+
+## Procedure
+
+1. Open a web browser.
+2. Visit the official Vagrant Downloads page.
+3. Select the version that matches your operating system.
+4. Download the installer.
+5. Run the installer and complete the installation by following the on-screen instructions.
+
+## Download Link
+
+https://developer.hashicorp.com/vagrant/downloads
+
+## Expected Result
+
+Vagrant should install successfully without errors. After installation, it becomes available from the command line.
+
+## Screenshot
+
+> Insert a screenshot of the Vagrant download page or the completed installation here.
+
+Example:
+
+markdown
+![Vagrant Installation](images/vagrant-installation.png)
+
+
+## Explanation
+
+Installing Vagrant is the first requirement for creating and managing virtual machines. Once installed, it can work with virtualization providers such as Oracle VirtualBox to provision development environments automatically
+## Screenshot
+
+> Insert a screenshot of the Vagrant download page or the completed installation here.
+
+Example:
+
+```markdown
+![Vagrant Installation]images/vagrant-installation.png
+```
+![Vagrant Installation](images/vagrant-installation.png)
