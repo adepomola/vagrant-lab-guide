@@ -97,7 +97,7 @@ Vagrant should install successfully without errors. After installation, it becom
 
 ## Screenshot
 
-> Insert a screenshot of the Vagrant download page or the completed installation here.
+> ![Vagrant Installation](images/vagrant-installation.png)
 
 Example:
 
