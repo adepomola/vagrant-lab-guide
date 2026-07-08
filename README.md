@@ -110,7 +110,7 @@ markdown
 Installing Vagrant is the first requirement for creating and managing virtual machines. Once installed, it can work with virtualization providers such as Oracle VirtualBox to provision development environments automatically
 ## Screenshot
 
-> Insert a screenshot of the Vagrant download page or the completed installation here.
+> ![Vagrant Installation](images/vagrant-installation.png)
 
 Example:
 
